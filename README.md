@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi there, I'm Savita Ugale 👋
 
-<!--
-**saumyavarpe-ui/saumyavarpe-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Backend Developer | AI & LLM Enthusiast
 
-Here are some ideas to get you started:
+I'm passionate about building secure, scalable backend applications, microservices, and AI-powered solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- Developing backend applications using Java and Spring Boot.
+- Building REST APIs and microservices.
+- Exploring Generative AI, LLM integration, Spring AI and RAG.
+- Learning cloud technologies, DevOps and system design.
+- Open to Backend Developer opportunities.
+
+## 🛠️ Technical Skills
+
+- **Languages:** Java, Python, SQL, Dart
+- **Backend:** Spring Boot, Spring Security, FastAPI, REST APIs
+- **Database:** MySQL, Redis
+- **AI:** OpenAI, Spring AI, LLM Integration, RAG
+- **Architecture:** Microservices, API Gateway, JWT
+- **Tools:** Git, GitHub, Docker, Postman, Maven
+
+## 📂 Featured Projects
+
+### Smart Warranty Management
+A warranty management project focused on microservices, product registration, warranty claims and AI-powered assistance.
+
+### AI Gateway Demo
+A unified AI gateway project designed to integrate multiple LLM providers through a common API.
+
+## 🎯 Currently Exploring
+
+- Generative AI and AI Agents
+- Distributed Systems
+- AWS Cloud
+- System Design
+- Secure API Development
+
+⭐ Always learning, building and improving!
